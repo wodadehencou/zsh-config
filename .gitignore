@@ -1,0 +1,12 @@
+# antidote 编译产物（由 .zsh_plugins.txt 自动生成）
+.zsh_plugins.zsh
+
+# 补全系统缓存
+.zcompdump*
+
+# 历史与会话
+.zsh_history
+.zsh_sessions/
+
+# macOS
+.DS_Store

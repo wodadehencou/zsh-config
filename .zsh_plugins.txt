@@ -1,0 +1,4 @@
+# ~/.config/zsh/.zsh_plugins.txt —— antidote 插件清单（一行一个）
+# 目前为空。后续在此添加，例如：
+#   zsh-users/zsh-autosuggestions
+#   zsh-users/zsh-syntax-highlighting
