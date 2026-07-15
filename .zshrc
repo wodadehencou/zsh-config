@@ -13,3 +13,9 @@ if [[ ! $zsh_plugins_static -nt $zsh_plugins ]]; then
   antidote bundle <$zsh_plugins >$zsh_plugins_static
 fi
 source $zsh_plugins_static
+
+# 加载自定义配置模块（在插件之后，以便使用插件提供的命令如 abbr）
+for _f in $ZDOTDIR/conf.d/*.zsh(N); do
+  source "$_f"
+done
+unset _f
