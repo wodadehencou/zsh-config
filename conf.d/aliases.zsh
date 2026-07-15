@@ -4,10 +4,10 @@
 alias b='cd ..'
 alias work='cd $HOME/Workspace'
 
-# 编辑器（fish 中 function 版优先，实际用 lvim）
-alias vim='lvim'
-alias vi='lvim'
-alias view='lvim -R'
+# 编辑器 -> nvim
+alias vim='nvim'
+alias vi='nvim'
+alias view='nvim -R'
 
 # ls -> eza
 alias ls='eza'
