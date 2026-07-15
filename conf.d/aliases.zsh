@@ -9,8 +9,12 @@ alias vim='nvim'
 alias vi='nvim'
 alias view='nvim -R'
 
-# ls -> eza
+# ls -> eza（含 fish 内置默认缩写 ll/la/l）
 alias ls='eza'
+alias ll='eza -lh --group-directories-first'
+alias la='eza -lah --group-directories-first'
+alias l='eza -lh --group-directories-first'
+alias lt='eza --tree --level=2'
 
 # 翻译（trans）
 alias en2zh='trans -s en -t zh-cn -v'
