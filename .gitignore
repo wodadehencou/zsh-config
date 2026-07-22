@@ -3,6 +3,7 @@
 
 # 补全系统缓存
 .zcompdump*
+.zcompcache/
 
 # 历史与会话
 .zsh_history
