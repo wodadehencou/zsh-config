@@ -4,7 +4,7 @@
 [[ -f "$HOME/.cargo/env" ]] && . "$HOME/.cargo/env"
 
 # JAVA_HOME（迁移自 fish set -Ux）
-export JAVA_HOME="/opt/homebrew/opt/openjdk@11"
+export JAVA_HOME="/opt/homebrew/opt/openjdk@21/libexec/openjdk.jdk/Contents/Home"
 
 # 额外 PATH（迁移自 fish fish_user_paths；去重由 typeset -U path 保证）
 typeset -U path
