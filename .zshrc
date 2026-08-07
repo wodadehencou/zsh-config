@@ -1,8 +1,5 @@
 # ~/.config/zsh/.zshrc —— 交互式配置入口
 
-# 补全系统
-autoload -Uz compinit && compinit
-
 # antidote 插件管理器（Homebrew 安装）
 source /opt/homebrew/opt/antidote/share/antidote/antidote.zsh
 

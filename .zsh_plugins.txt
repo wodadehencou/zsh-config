@@ -1,7 +1,8 @@
 # ~/.config/zsh/.zsh_plugins.txt —— antidote 插件清单（一行一个，顺序有意义）
 
-# 通用补全库（需在 compinit 前被发现，antidote 会处理 fpath）
-zsh-users/zsh-completions
+# 通用补全库：先注册补全目录，再初始化补全系统。
+# fzf-tab 必须在 compinit 之后加载，因此初始化放在这一项的 post hook。
+zsh-users/zsh-completions kind:fpath path:src post:'autoload -Uz compinit && compinit -d $ZDOTDIR/.zcompdump'
 
 # 历史命令自动建议（fish 默认自带的灰色补全）
 zsh-users/zsh-autosuggestions
