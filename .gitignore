@@ -9,5 +9,8 @@
 .zsh_history
 .zsh_sessions/
 
+# 仅限本机的密钥和私有环境变量
+conf.d/secrets.zsh
+
 # macOS
 .DS_Store
