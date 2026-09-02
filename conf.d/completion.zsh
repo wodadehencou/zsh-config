@@ -11,6 +11,12 @@ zstyle ':completion:*' format '%F{yellow}-- %d --%f'
 zstyle ':completion:*' descriptions yes
 zstyle ':completion:*' verbose yes
 
+# cd 使用原生横向菜单；其他命令继续交给 fzf-tab。
+zstyle ':fzf-tab:complete:cd:*' disabled-on any
+zstyle ':completion:*:cd:*' menu select
+zstyle ':completion:*:cd:*' list-packed true
+zstyle ':completion:*:cd:*' list-rows-first true
+
 # 缓存 git、brew 等开销较大的动态补全结果。
 zstyle ':completion:*' use-cache yes
 zstyle ':completion:*' cache-path "$ZDOTDIR/.zcompcache"

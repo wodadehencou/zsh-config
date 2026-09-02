@@ -16,8 +16,5 @@ ohmyzsh/ohmyzsh path:plugins/colored-man-pages
 # gi 命令：拉取 gitignore 模板（对应 plugin-gi）
 ohmyzsh/ohmyzsh path:plugins/gitignore
 
-# git 缩写引擎：支持 fish 式「回车展开」的 abbr（条目在 conf.d 中定义）
-olets/zsh-abbr
-
 # 语法高亮 —— 必须放在最后一行加载
 zsh-users/zsh-syntax-highlighting

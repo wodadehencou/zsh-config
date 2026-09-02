@@ -1,8 +1,15 @@
-# 普通别名与小函数（从 fish abbr.fish / functions 转换）
+# 普通别名与小函数（从 fish 配置转换）
 
 # 导航 / 基础
 alias b='cd ..'
 alias work='cd $HOME/Workspace'
+
+# Git
+alias gs='git status'
+alias glog='git log --graph --decorate --date=short --pretty=tformat:"%h %ad %an %d %s" --stat'
+alias gco='git checkout'
+alias gau='git add --update'
+alias gp='git push'
 
 # 编辑器 -> nvim
 alias vim='nvim'

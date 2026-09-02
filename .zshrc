@@ -11,7 +11,7 @@ if [[ ! $zsh_plugins_static -nt $zsh_plugins ]]; then
 fi
 source $zsh_plugins_static
 
-# 加载自定义配置模块（在插件之后，以便使用插件提供的命令如 abbr）
+# 加载自定义配置模块
 for _f in $ZDOTDIR/conf.d/*.zsh(N); do
   source "$_f"
 done
