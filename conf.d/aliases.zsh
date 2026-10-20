@@ -9,6 +9,7 @@ alias gs='git status'
 alias glog='git log --graph --decorate --date=short --pretty=tformat:"%h %ad %an %d %s" --stat'
 alias gco='git checkout'
 alias gau='git add --update'
+alias ga='git add'
 alias gp='git push'
 
 # 编辑器 -> nvim

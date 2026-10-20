@@ -1,4 +1,6 @@
-# 历史记录：所有会话（tab）共享同一份历史，实时互通
+# 历史记录：
+# - HISTFILE / fzf / autosuggestions 跨会话实时共享
+# - 方向键使用下面单独维护的当前会话历史
 
 HISTFILE="$ZDOTDIR/.zsh_history"
 HISTSIZE=100000        # 内存中保留的条数
@@ -14,3 +16,33 @@ setopt HIST_IGNORE_ALL_DUPS   # 已存在的重复命令删旧留新
 setopt HIST_IGNORE_SPACE      # 以空格开头的命令不入历史
 setopt HIST_REDUCE_BLANKS     # 去除多余空白
 setopt HIST_VERIFY            # 展开历史（!! 等）后先回显再执行
+setopt HIST_NO_STORE          # history 命令本身不进入历史
+
+# 单独记录本会话执行过的命令，供方向键使用。
+# zshaddhistory 只会收到当前 shell 新执行的命令，不会收到从其他会话导入的历史。
+typeset -ga _session_history=()
+typeset -gi _session_history_index=1
+typeset -g _session_history_draft=''
+
+_session_history_add() {
+  local entry=${1%$'\n'}
+  local item
+  local -a kept
+
+  # 与 HIST_IGNORE_SPACE / HIST_IGNORE_ALL_DUPS 的行为保持一致。
+  [[ -z $entry || $entry == [[:space:]]* || $entry == history ]] && return 0
+  for item in "${_session_history[@]}"; do
+    [[ $item == "$entry" ]] || kept+=("$item")
+  done
+  _session_history=("${kept[@]}" "$entry")
+  _session_history_index=$(( ${#_session_history} + 1 ))
+  _session_history_draft=''
+}
+
+_session_history_reset() {
+  _session_history_index=$(( ${#_session_history} + 1 ))
+  _session_history_draft=''
+}
+
+autoload -Uz add-zsh-hook
+add-zsh-hook zshaddhistory _session_history_add
