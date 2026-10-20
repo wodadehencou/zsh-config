@@ -8,3 +8,4 @@ export HOMEBREW_CORE_GIT_REMOTE="https://mirrors.ustc.edu.cn/homebrew-core.git"
 
 # Homebrew（设置 PATH / MANPATH / INFOPATH，登录时一次即可）
 eval "$(/opt/homebrew/bin/brew shellenv)"
+_zsh_setup_path

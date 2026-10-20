@@ -16,3 +16,4 @@ for _f in $ZDOTDIR/conf.d/*.zsh(N); do
   source "$_f"
 done
 unset _f
+_zsh_setup_path
