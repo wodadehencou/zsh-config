@@ -23,6 +23,7 @@ alias ll='eza -lh --group-directories-first'
 alias la='eza -lah --group-directories-first'
 alias l='eza -lh --group-directories-first'
 alias lt='eza --tree --level=2'
+alias ltr='eza -lh --sort=date'
 
 # 翻译（trans）
 alias en2zh='trans -s en -t zh-cn -v'
