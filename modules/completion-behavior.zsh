@@ -19,4 +19,4 @@ zstyle ':completion:*:cd:*' list-rows-first true
 
 # 缓存 git、brew 等开销较大的动态补全结果。
 zstyle ':completion:*' use-cache yes
-zstyle ':completion:*' cache-path "$ZDOTDIR/.zcompcache"
+zstyle ':completion:*' cache-path "$zsh_cache_dir/completion"

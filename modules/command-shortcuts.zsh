@@ -46,9 +46,9 @@ ldd() {
   esac
 }
 
-# ssh: 保持连接 + X 转发（从 fish _ssh.fish 转换）
+# ssh: 保持连接 + X 转发；远端使用通用的 terminfo
 ssh() {
-  command ssh -o serveraliveinterval=360 -X "$@"
+  TERM=xterm-256color command ssh -o serveraliveinterval=360 -X "$@"
 }
 
 # cmake: 默认导出 compile_commands.json（--build/--install 除外）

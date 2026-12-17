@@ -1,16 +1,8 @@
-# antidote 编译产物（由 .zsh_plugins.txt 自动生成）
-.zsh_plugins.zsh
-
-# 补全系统缓存
-.zcompdump*
-.zcompcache/
-
-# 历史与会话
-.zsh_history
+# macOS 终端会话
 .zsh_sessions/
 
 # 仅限本机的密钥和私有环境变量
-conf.d/secrets.zsh
+modules/local-secrets.zsh
 
 # macOS
 .DS_Store
